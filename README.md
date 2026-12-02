@@ -23,9 +23,9 @@ This server does **not** replace Claude's underlying model. Claude can remain th
 1. Connect this GitHub repository to a Cloudflare Worker.
 2. Add these as **Worker Secrets**, not regular text files or committed variables:
    - `GEMINI_API_KEY`: Google AI Studio API key.
-   - `MCP_BEAR_TOKEN`: a long random token used to protect the MCP endpoint.
+   - `MCP_BEARER_TOKEN`: a long, random token used to protect the MCP endpoint.
 3. Optional Worker variable:
-   - `GEMINI_MODEL`: defaults to `gemini-2.5-flash`.
+   - `GEMINI_MODEL`: defaults to `gemini-3.8-flash`.
 4. Deploy the Worker.
 5. Verify `https://YOUR-WORKER.workers.dev/health` returns `{"status":"ok", ...}`.
 6. Configure the MCP client to connect to `https://YOUR-WORKER.workers.dev/mcp` and send `Authorization: Bearer YOUR_TOKEN`.

@@ -1,4 +1,4 @@
 # Copy to .dev.vars for local-only testing. Never commit real values.
 GEMINI_API_KEY=YOUR_LOCAL_TEST_KEY
 MCP_BEARER_TOKEN=YOUR_LONG_RANDOM_TOKEN
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.8-flash

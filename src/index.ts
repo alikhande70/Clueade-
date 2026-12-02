@@ -11,7 +11,7 @@ type Bindings = {
 };
 
 const bindings = env as unknown as Bindings;
-const DEFAULT_MODEL = "gemini-2.5-flash";
+const DEFAULT_MODEL = "gemini-3.8-flash";
 const MAX_IMAGE_BASE64_LENGTH = 10_000_000;
 
 function errorText(error: unknown): string {
